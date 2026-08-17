@@ -147,9 +147,3 @@ streamlit run app/dashboard/dashboard.py
 * Deploy dashboard online
 * Add real-time streaming pipeline
 * Optimize database queries
-
----
-
-## 👨‍💻 Author
-
-Varun Reddy
